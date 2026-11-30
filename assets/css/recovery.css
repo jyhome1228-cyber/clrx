@@ -28,3 +28,10 @@
 @media(max-width:1000px){.rp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-card:nth-child(3){border-left:0}.rp-card:nth-child(n+3){border-top:1px solid #d6dde6}}
 @media(max-width:600px){.rp-section{padding:56px 0}.rp-section .rp-lead{font-size:14px;margin-bottom:26px}.rp-grid{grid-template-columns:1fr}.rp-card,.rp-compact .rp-card{padding:23px 19px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px}.rp-card+.rp-card{border-left:0;border-top:1px solid #d6dde6}.rp-card-top,.rp-compact .rp-card-top{gap:10px;padding:0;align-items:center}.rp-card-top::before,.rp-compact .rp-card-top::before{width:70px;height:70px}.rp-card-top svg,.rp-compact .rp-card-top svg{width:72px;height:72px;padding:17px}.rp-card-top strong{font-size:9px;letter-spacing:.035em}.rp-card-body p{min-height:0;margin-bottom:15px;font-size:13px}.rp-card-body h3{font-size:19px;margin-bottom:8px}.rp-card-body a,.rp-card-body .rp-product{padding-top:12px;font-size:12px}.rp-section .rp-note{font-size:11px!important}}
 @media(prefers-reduced-motion:reduce){.rp-card{transition:none}}
+
+/* Explicit icon layering: isolate decorative disc from vector artwork. */
+.rp-section .rp-card-top{isolation:isolate;overflow:visible}
+.rp-section .rp-card-top::before{z-index:0;pointer-events:none}
+.rp-section .rp-card-top .rp-icon{display:block!important;position:relative!important;z-index:2!important;opacity:1!important;visibility:visible!important;order:-1;flex:none;width:102px!important;height:102px!important;max-width:none!important;padding:23px;object-fit:contain;box-sizing:border-box}
+.rp-section.rp-compact .rp-card-top .rp-icon{width:78px!important;height:78px!important;padding:17px}
+@media(max-width:600px){.rp-section .rp-card-top .rp-icon,.rp-section.rp-compact .rp-card-top .rp-icon{width:72px!important;height:72px!important;padding:16px}}
