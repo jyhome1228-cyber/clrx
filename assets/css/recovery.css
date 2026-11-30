@@ -1,1 +1,30 @@
-.rp-section{padding:88px 0;background:#f2f4f7;color:#172035}.rp-section .rp-title{font:600 clamp(30px,3vw,46px)/1.2 Manrope,Pretendard,sans-serif;letter-spacing:-.045em;margin:0 0 16px}.rp-section .rp-lead{font-size:16px;line-height:1.8;max-width:720px;margin:0 0 36px}.rp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.rp-card{background:white;border:1px solid #d4dce5;min-width:0;display:flex;flex-direction:column}.rp-card-top{background:#041e42;color:#fff;padding:24px 20px;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:92px}.rp-card-top svg{width:48px;height:48px;flex:none}.rp-card-top strong{font:600 13px Manrope,sans-serif;letter-spacing:.03em}.rp-card-body{padding:24px 20px;display:flex;flex:1;flex-direction:column}.rp-card-body h3{font-size:20px;letter-spacing:-.035em;margin:0 0 12px;font-weight:600}.rp-card-body p{font-size:14px;line-height:1.75;margin:0 0 20px;color:#536173}.rp-card-body a,.rp-card-body .rp-product{margin-top:auto;border-top:1px solid #d4dce5;padding-top:14px;font-size:13px;font-weight:600;line-height:1.5}.rp-card-body a:hover{text-decoration:underline}.rp-note{font-size:13px;line-height:1.8;margin:24px 0;color:#536173}.rp-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.rp-compact .rp-card-body p{display:none}.rp-compact .rp-card-body{padding:18px}.rp-compact .rp-card-top{min-height:76px;padding:15px 18px}@media(max-width:1000px){.rp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.rp-section{padding:55px 0}.rp-grid{grid-template-columns:1fr;gap:12px}.rp-card-top{min-height:72px;padding:12px 20px}.rp-card-top svg{width:40px;height:40px}.rp-card-body{padding:20px}.rp-section .rp-lead{font-size:14px;margin-bottom:24px}}
+/* CLRX recovery care — editorial clinical infographic */
+.rp-section{padding:96px 0;background:#f5f6f8;color:#041e42}
+.rp-section .rp-title{font:600 clamp(30px,3vw,46px)/1.18 Manrope,Pretendard,sans-serif;letter-spacing:-.045em;margin:0 0 14px}
+.rp-section .rp-lead{font-size:16px;line-height:1.8;max-width:780px;margin:0 0 42px;color:#43546a}
+.rp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border:1px solid #d6dde6;border-top:2px solid #041e42}
+.rp-card{min-width:0;display:flex;flex-direction:column;position:relative;padding:30px 26px 24px;background:#fff;transition:background .25s ease}
+.rp-card+.rp-card{border-left:1px solid #d6dde6}
+.rp-card:hover{background:#f9fafc}
+.rp-card-top{display:flex;flex-direction:column;align-items:flex-start;gap:22px;padding:0 0 24px;color:#041e42;position:relative}
+.rp-card-top::before{content:"";position:absolute;top:0;left:0;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fff 0%,#edf1f6 58%,#e1e7ef 100%);border:1px solid #d9e1ea}
+.rp-card-top svg{order:-1;width:102px;height:102px;padding:25px;position:relative;flex:none;stroke-width:1.25}
+.rp-card-top strong{font:600 12px/1.5 Manrope,Pretendard,sans-serif;letter-spacing:.09em;color:#526780}
+.rp-card-body{padding:0;display:flex;flex:1;flex-direction:column}
+.rp-card-body h3{font-size:clamp(19px,1.5vw,23px);letter-spacing:-.04em;margin:0 0 13px;font-weight:600;line-height:1.4}
+.rp-card-body p{font-size:14px;line-height:1.85;margin:0 0 30px;color:#536173;min-height:3.7em}
+.rp-card-body a,.rp-card-body .rp-product{margin-top:auto;border-top:1px solid #d6dde6;padding:17px 0 0;font-size:13px;font-weight:600;line-height:1.55;display:block}
+.rp-card-body a{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rp-card-body a::after{content:"›";font-size:19px;font-weight:400;line-height:1}
+.rp-card-body a:hover{text-decoration:underline;text-underline-offset:4px}
+.rp-section .rp-note{font-size:12px!important;line-height:1.8!important;margin:20px 0 0!important;color:#536173!important;max-width:1040px}
+.rp-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.rp-compact .rp-card-body p{display:none}
+.rp-compact .rp-card{padding:24px 22px}
+.rp-compact .rp-card-top{padding-bottom:16px;gap:16px}
+.rp-compact .rp-card-top::before{width:76px;height:76px}
+.rp-compact .rp-card-top svg{width:78px;height:78px;padding:18px}
+.rp-compact .rp-card-body h3{margin-bottom:22px}
+@media(max-width:1000px){.rp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-card:nth-child(3){border-left:0}.rp-card:nth-child(n+3){border-top:1px solid #d6dde6}}
+@media(max-width:600px){.rp-section{padding:56px 0}.rp-section .rp-lead{font-size:14px;margin-bottom:26px}.rp-grid{grid-template-columns:1fr}.rp-card,.rp-compact .rp-card{padding:23px 19px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px}.rp-card+.rp-card{border-left:0;border-top:1px solid #d6dde6}.rp-card-top,.rp-compact .rp-card-top{gap:10px;padding:0;align-items:center}.rp-card-top::before,.rp-compact .rp-card-top::before{width:70px;height:70px}.rp-card-top svg,.rp-compact .rp-card-top svg{width:72px;height:72px;padding:17px}.rp-card-top strong{font-size:9px;letter-spacing:.035em}.rp-card-body p{min-height:0;margin-bottom:15px;font-size:13px}.rp-card-body h3{font-size:19px;margin-bottom:8px}.rp-card-body a,.rp-card-body .rp-product{padding-top:12px;font-size:12px}.rp-section .rp-note{font-size:11px!important}}
+@media(prefers-reduced-motion:reduce){.rp-card{transition:none}}
