@@ -1,0 +1,23 @@
+/* CLRX editorial product detail: original artwork, uninterrupted and responsive. */
+.clrx-detail{padding-top:82px;background:#fff;color:#08172d}
+.clrx-detail .detail-intro{width:min(calc(100% - 80px),1000px);margin:0 auto;padding:44px 0 30px}
+.clrx-detail .detail-meta{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:14px;font-size:12px;letter-spacing:.05em;color:#526378}
+.clrx-detail .detail-meta a{padding:8px 0;text-decoration:underline;text-underline-offset:4px}
+.clrx-detail h1{font-size:clamp(27px,3.1vw,42px);font-weight:500;letter-spacing:-.04em;line-height:1.2;overflow-wrap:anywhere;margin:0 0 10px}
+.clrx-detail .detail-description{font-size:15px;line-height:1.65;margin:0;color:#4a5c70}
+.clrx-detail .detail-language{font-size:13px;line-height:1.6;margin:14px 0 0;color:#526378}
+.clrx-detail .detail-artwork{width:100%;max-width:1000px;margin:0 auto;background:#fff}
+.clrx-detail .detail-artwork img{display:block;width:100%;height:auto;max-width:100%;margin:0;padding:0;border:0;border-radius:0}
+.clrx-detail .detail-actions{width:min(calc(100% - 80px),1000px);margin:0 auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:38px 0 52px}
+.clrx-detail .detail-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border:1px solid #041e42;border-radius:0;padding:12px 22px;font-size:13px;font-weight:600;color:#041e42}
+.clrx-detail .detail-actions a:hover{background:#041e42;color:#fff}
+@media(max-width:760px){
+ .clrx-detail{padding-top:68px}
+ .clrx-detail .detail-intro,.clrx-detail .detail-actions{width:calc(100% - 36px)}
+ .clrx-detail .detail-intro{padding:28px 0 24px}
+ .clrx-detail .detail-meta{margin-bottom:12px}
+ .clrx-detail h1{font-size:clamp(24px,6.8vw,32px)}
+ .clrx-detail .detail-description{font-size:14px}
+ .clrx-detail .detail-actions{padding:25px 0 35px}
+ .clrx-detail .detail-actions a{flex:1 1 140px;padding:12px 10px}
+}
