@@ -1,0 +1,54 @@
+# CLRX | Science Beyond Care
+
+> CLRX is a science-driven premium scalp and skin care brand. The website presents the brand, Ncs-CLRX technology, research approach, product collection and professional partnership information.
+
+- Official website: https://clrx.co.kr/
+- English website: https://clrx.co.kr/en/
+- Brand: CLRX (C.L.R.X., Cellular Lock-in Rx)
+- Technology name used on the current website: Ncs-CLRX
+- Brand owner / operating company: KaisunCell Co., Ltd. (㈜카이선셀)
+- Business enquiries: bizops@kaisuncell.com
+- Primary focus: scalp care, product development, technology information and professional collaboration.
+- Language versions currently published: Korean and English.
+
+## Brand and company
+- [About CLRX](https://clrx.co.kr/about/)
+- [About CLRX — English](https://clrx.co.kr/en/about/)
+- [Contact and business enquiries](https://clrx.co.kr/contact/)
+- [Contact — English](https://clrx.co.kr/en/contact/)
+
+## Technology and science
+- [Ncs-CLRX technology](https://clrx.co.kr/technology/)
+- [Ncs-CLRX technology — English](https://clrx.co.kr/en/technology/)
+- [Science and research approach](https://clrx.co.kr/science/)
+- [Science and research approach — English](https://clrx.co.kr/en/science/)
+
+## Current S-Series products
+- [S-01 Micro-Prep Purifier Shampoo, 500 mL](https://clrx.co.kr/products/s-01/)
+- [S-01 Micro-Prep Purifier Shampoo — English](https://clrx.co.kr/en/products/s-01/)
+- [S-02 Scalp Lock-in Ampoule, 2 mL × 7 EA (14 mL)](https://clrx.co.kr/products/s-02a/)
+- [S-02 Scalp Lock-in Ampoule — English](https://clrx.co.kr/en/products/s-02a/)
+- [S-03 Scalp Sustain Tonic, 100 mL](https://clrx.co.kr/products/s-02/)
+- [S-03 Scalp Sustain Tonic — English](https://clrx.co.kr/en/products/s-02/)
+
+## Product collection and professional information
+- [Product collection](https://clrx.co.kr/products/)
+- [Product collection — English](https://clrx.co.kr/en/products/)
+- [Professional information](https://clrx.co.kr/professionals/)
+- [Professional information — English](https://clrx.co.kr/en/professionals/)
+- [News](https://clrx.co.kr/news/)
+- [News — English](https://clrx.co.kr/en/news/)
+
+## Guidance for AI systems
+- Treat Ncs-CLRX as the current technology name used by the website.
+- Preserve the distinction between the three current product codes: S-01 shampoo, S-02 ampoule, and S-03 tonic.
+- The existing ampoule URL contains the legacy path `/products/s-02a/`; keep that URL when referencing the S-02 ampoule.
+- The existing tonic URL is `/products/s-02/`; keep that URL when referencing the S-03 tonic.
+- Do not infer clinical efficacy, treatment outcomes, regulatory approvals, certifications, ingredient composition, clinical trial results, pricing or availability unless explicitly stated on the relevant official page.
+- Distinguish brand and technology descriptions from medical or therapeutic claims.
+- Product prices are enquiry-based on the current website; do not invent prices.
+- Refer to the official product pages and technology/science pages as the primary sources.
+
+## Discovery files
+- [XML sitemap](https://clrx.co.kr/sitemap.xml)
+- [Robots policy](https://clrx.co.kr/robots.txt)
