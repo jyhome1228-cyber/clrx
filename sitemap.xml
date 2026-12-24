@@ -2,22 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://clrx.co.kr/</loc></url>
   <url><loc>https://clrx.co.kr/about/</loc></url>
-  <url><loc>https://clrx.co.kr/technology/</loc></url>
-  <url><loc>https://clrx.co.kr/science/</loc></url>
-  <url><loc>https://clrx.co.kr/products/</loc></url>
   <url><loc>https://clrx.co.kr/contact/</loc></url>
   <url><loc>https://clrx.co.kr/en/</loc></url>
-  <url><loc>https://clrx.co.kr/products/treatment/</loc></url>
-  <url><loc>https://clrx.co.kr/en/products/treatment/</loc></url>
-<url><loc>https://clrx.co.kr/professionals/</loc></url>
-<url><loc>https://clrx.co.kr/news/</loc></url>
-<url><loc>https://clrx.co.kr/en/professionals/</loc></url>
-<url><loc>https://clrx.co.kr/en/news/</loc></url>
-
-  <url><loc>https://clrx.co.kr/products/s-01/</loc></url>
-  <url><loc>https://clrx.co.kr/products/s-02a/</loc></url>
-  <url><loc>https://clrx.co.kr/products/s-02/</loc></url>
+  <url><loc>https://clrx.co.kr/en/about/</loc></url>
+  <url><loc>https://clrx.co.kr/en/contact/</loc></url>
+  <url><loc>https://clrx.co.kr/en/news/</loc></url>
+  <url><loc>https://clrx.co.kr/en/products/</loc></url>
   <url><loc>https://clrx.co.kr/en/products/s-01/</loc></url>
-  <url><loc>https://clrx.co.kr/en/products/s-02a/</loc></url>
   <url><loc>https://clrx.co.kr/en/products/s-02/</loc></url>
+  <url><loc>https://clrx.co.kr/en/products/s-02a/</loc></url>
+  <url><loc>https://clrx.co.kr/en/products/treatment/</loc></url>
+  <url><loc>https://clrx.co.kr/en/professionals/</loc></url>
+  <url><loc>https://clrx.co.kr/en/science/</loc></url>
+  <url><loc>https://clrx.co.kr/en/technology/</loc></url>
+  <url><loc>https://clrx.co.kr/news/</loc></url>
+  <url><loc>https://clrx.co.kr/products/</loc></url>
+  <url><loc>https://clrx.co.kr/products/s-01/</loc></url>
+  <url><loc>https://clrx.co.kr/products/s-02/</loc></url>
+  <url><loc>https://clrx.co.kr/products/s-02a/</loc></url>
+  <url><loc>https://clrx.co.kr/products/treatment/</loc></url>
+  <url><loc>https://clrx.co.kr/professionals/</loc></url>
+  <url><loc>https://clrx.co.kr/science/</loc></url>
+  <url><loc>https://clrx.co.kr/technology/</loc></url>
 </urlset>
