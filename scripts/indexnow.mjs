@@ -5,7 +5,7 @@ const origin='https://clrx.co.kr/';
 const key='f3497b45abee207548c10d138520f2bc';
 
 function readUrls(xml){
-  const urls=[...xml.matchAll(/<loc>\\s*([^<]+?)\\s*<\\/loc>/g)].map(m=>m[1].replace(/&amp;/g,'&'));
+  const urls=[...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1].replace(/&amp;/g,'&'));
   assert.ok(urls.length>0 && urls.length<=10000,'Invalid sitemap URL count');
   assert.equal(new Set(urls).size,urls.length,'Duplicate sitemap URLs');
   for(const url of urls){
@@ -42,7 +42,7 @@ async function ready(){
       const response=await request(url);
       assert.equal(response.status,200,'URL unavailable: '+url);
       const html=await response.text();
-      assert.ok(/<title>[^<]+<\\/title>/.test(html),'Missing title: '+url);
+      assert.ok(/<title>[^<]+<\/title>/.test(html),'Missing title: '+url);
       assert.ok(html.includes('<link rel="canonical" href="'+url+'">'),'Canonical mismatch: '+url);
       assert.ok(!/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html),'Noindex URL in sitemap: '+url);
     }));
