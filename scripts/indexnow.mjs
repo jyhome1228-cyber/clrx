@@ -46,7 +46,7 @@ async function ready(){
       assert.ok(html.includes('<link rel="canonical" href="'+url+'">'),'Canonical mismatch: '+url);
       assert.ok(!/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html),'Noindex URL in sitemap: '+url);
       if(url===origin)assert.ok(html.includes('"@type":"Organization"'),'Homepage Organization schema missing');
-      if(/\\/products\\/s-(01|02|02a)\\/$/.test(new URL(url).pathname))assert.ok(html.includes('"@type":"Product"'),'Product schema missing: '+url);
+      if(url.includes('/products/s-01/')||url.includes('/products/s-02/')||url.includes('/products/s-02a/'))assert.ok(html.includes('"@type":"Product"'),'Product schema missing: '+url);
       assert.ok(!html.includes('Water-Soluble CTSF'),'Legacy CTSF material label remains: '+url);
     }));
   }
